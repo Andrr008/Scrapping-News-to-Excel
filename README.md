@@ -1,4 +1,4 @@
-# Belajar Web Scraping dengan Python & BeautifulSoup
+# Web Scraping Using Python to Excel
 
 Proyek latihan web scraping menggunakan Python untuk mengambil data berita dari HTML statis, memprosesnya dengan `BeautifulSoup` dan `pandas`, lalu menyimpannya secara bertahap ke file Excel (`.xlsx`).
 
